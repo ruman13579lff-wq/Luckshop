@@ -16,11 +16,11 @@ var telegram_group_link = "https://t.me/Rumanbha";
 // =======================================================
 // YOUTUBE CHANNEL LINK
 // =======================================================
-var youtube_channel_link = "https://youtube.com/@rumanbhaia?si=BkA9LYzKoNajP4cv";
+var youtube_channel_link = "https://youtu.be/CN6aW4hGRPQ?si=ic6UmkhzjpQLKnoR";
 
 // =======================================================
 // NOTIFICATION TEXT
 // =======================================================
 var notification_text = `সবথেকে কম দামে টপ করার জন্য সেরা ওয়েবসাইট
 ১০০% বিশ্বস্ত ও দ্রুত ডেলিভারিতে
-অর্ডার করুন নিশ্চিন্তে ♥️`;
+অর্ডার করুন নিশ্চিন্তে। কোন সমস্যা হলে টেলিগ্রামে মেসেজ করুন ♥️`;
