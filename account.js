@@ -1,7 +1,7 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (RUMANBHAI)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "RUMANBHAI";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
